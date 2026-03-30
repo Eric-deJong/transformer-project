@@ -8,3 +8,4 @@ spacy
 torch
 datasets
 huggingface_hub
+kagglehub
